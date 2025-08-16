@@ -1,0 +1,16 @@
+*.o
+*.obj
+*.exe
+*.out
+a.out
+/build/
+/bin/
+/dist/
+/out/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+*.dat
+*.xml
